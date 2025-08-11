@@ -53,7 +53,7 @@ campoNomeAmigo.addEventListener('keydown', function(event) {
     if (event.key === 'Enter') { // ou event.keyCode === 13 para navegadores mais antigos
         // 4. Se for Enter, chamar a função adicionarAmigo()
         adicionarAmigo();
-        // Opcional: Impedir o comportamento padrão do Enter (que em alguns formulários recarrega a página)
+        // Impedir o comportamento padrão do Enter (que em alguns formulários recarrega a página)
         event.preventDefault(); 
     }
 });
